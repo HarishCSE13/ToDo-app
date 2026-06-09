@@ -1,0 +1,134 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html{
+  background-color: rgba(5, 1, 17, 0.826);
+
+  text-align: center;
+  
+
+}
+
+header{
+  position: fixed;
+  top: 0px;
+  background-color: beige;
+  color: black;
+  width: 100%;
+}
+
+footer{
+  background-color: beige;
+  color: black;
+  
+  position: fixed;
+  bottom: 0px;
+  text-align: center;
+  width: 100%;
+}
+
+.Content{
+  color: aquamarine;
+  margin: 200px;
+  margin-top: 100px;
+
+  height: 10vh;
+}
+
+ul{
+  list-style: none;
+  background-color: rgba(240, 248, 255, 0.532);
+  width: 100%;
+  border: 1px white solid;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  font-size: 1.70rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+.Button{
+  
+  color: rgb(13, 15, 17);
+  margin-left: 10px;
+  padding: .1rem;
+  font-size: 1.50rem;
+}
+
+.Button:hover{
+  color: red;
+}
+
+.Item1 input[type="checkbox"]{
+  transform: scale(2);
+  margin-right: 12px;
+  
+}
+
+
+.Empty{
+  font-size: 1.6rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Item1{
+  display: flex;
+  align-items: center;
+
+  padding: 10px;
+}
+
+.addForm{
+  color: aqua;
+  font-size: 1.1rem;
+  margin-right: 10px;
+}
+
+.Submit{
+  font-size: 1.50rem;
+  color: red;
+  padding: 2px;
+  background-color: bisque;
+  margin-left: 5px;
+  border: 1px solid black;
+  border-radius: 20%;
+}
+
+.Form{
+  font-size: 1.50rem;
+  color: rgb(9, 8, 8);
+  padding: .28rem;
+  background-color: bisque;
+}
+
+
+.AddItem1{
+  position: fixed;
+  bottom: 40px;
+  margin-left: 350px;
+}
+
+.Label{
+  margin-left: -9999px;
+}
+
+
+.searchForm{
+  
+  font-size: 1.50rem;
+  color: rgb(9, 8, 8);
+  padding: .28rem;
+  background-color: bisque;
+  margin-bottom: 40px;
+
+}
+
+
+.SearchL{
+  margin-left: -99999px;
+}
